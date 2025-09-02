@@ -37,3 +37,11 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Process in hand
  npx create-next-app@latest . --typescript
+ npm install framer-motion
+ npm install embla-carousel-react
+ npm install embla-carousel-auto-scroll
+ npm install react-icons
+ npm install @apollo/client graphql
+ npm install @apollo/client@latest
+ npm install react-calendar-heatmap date-fns
+ npm install react-aws-icons
