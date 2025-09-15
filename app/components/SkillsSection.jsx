@@ -2,14 +2,12 @@
 import React, { useState } from "react";
 import Skills from "./Skills";
 
-const SkillsSection = () => {
-  const [showAll, setShowAll] = useState(false);
-
+const SkillsSection = ({ certifications }) => {
+  // Always show carousel (auto-scroll) by default
   return (
     <section className="w-full mb-16 flex flex-col items-center">
       <div className="w-full max-w-5xl mx-auto">
-        {/* Only pass showAll to Skills, let Skills handle tab switching and hover logic internally */}
-        <Skills />
+        <Skills certifications={certifications} showAll={false} />
       </div>
     </section>
   );

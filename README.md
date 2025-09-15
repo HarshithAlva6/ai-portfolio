@@ -41,7 +41,10 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
  npm install embla-carousel-react
  npm install embla-carousel-auto-scroll
  npm install react-icons
+ npm install react-aws-icons
+ npm install @lobehub/icons
  npm install @apollo/client graphql
  npm install @apollo/client@latest
  npm install react-calendar-heatmap date-fns
- npm install react-aws-icons
+ npm install pdfjs-dist
+
